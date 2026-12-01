@@ -1,0 +1,4 @@
+INFO: Application initialized
+DEBUG: Connecting to database
+ERROR: Connection timeout on port 3306
+INFO: Retrying connection
